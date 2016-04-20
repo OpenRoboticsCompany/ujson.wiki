@@ -1,3 +1,3 @@
 # Welcome to the ujson wiki!
 
-[ujson Protocol Specification](linky)
+[ujson Protocol Specification](ujson-protocol-specification)
